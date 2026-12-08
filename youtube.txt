@@ -1,0 +1,22 @@
+! Title: uBO-Slop YouTube Gemini
+! Last modified: %timestamp%
+! Expires: 14 days
+! Description: Hide Gemini features on YouTube
+! License: https://github.com/plutoniumnerd/uBO-Slop/blob/main/LICENSE
+! Homepage: https://github.com/plutoniumnerd/uBO-Slop
+
+! Gemini ahole button
+www.youtube.com## .you-chat-entrypoint-button:upward(1)
+
+
+! Mobile
+
+! Gemini ahole button
+m.youtube.com## .you-chat-entrypoint-button:style(position: absolute !important; visibility: hidden !important;)
+
+! Hide Gemini tab of the comment carousel
+m.youtube.com## yt-carousel-item-view-model[aria-label="Ask"]
+! Hide carousel dots
+m.youtube.com##.ytVideoMetadataCarouselViewModelHost yt-carousel-dots-shape
+! Fix comment width
+m.youtube.com##.ytVideoMetadataCarouselViewModelItemSection:style(min-width: 0 !important)
