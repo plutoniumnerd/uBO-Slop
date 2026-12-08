@@ -1,0 +1,24 @@
+! Title: uBO-Slop Google
+! Last modified: %timestamp%
+! Expires: 14 days
+! Description: Hide Gemini from Google
+! License: https://github.com/plutoniumnerd/uBO-Slop/blob/main/LICENSE
+! Homepage: https://github.com/plutoniumnerd/uBO-Slop
+
+! Slopstorming
+google.com## form[action="/search"] path[d*="M423.5-103.5Q400-127 400-160H560q0,33-23.5,56.5T480"]:upward(3)
+! File description
+google.com## form[action="/search"] path[d*="M720-330q0,104-73,177T470-80T293-153T220-330V-700q0-75 52.5-127"]:upward(3)
+! Image creation
+google.com## form[action="/search"] path[d*="M408-80q-84,0-130-3.5T200-103q-32-17-56-41t-41-56q-16-32-19.5"]:upward(4)
+
+! AI mode
+www.google.com## form button:has(path[d*="M740-560q-6,0-8-6q-16-61-60.5-105.5T566-732q-6-2-6-8q0-7 6-8q61-16"])[aria-pressed="false"]
+
+! AI Sidebar
+www.google.com## body > div:style(margin-left: 0 !important)
+www.google.com## header:upward(2):has([data-lhsb="settings"])
+
+! AI Overview
+! www.google.com## #m-x-content:upward(9)
+www.google.com## [data-lf-template-root=""]
